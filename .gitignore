@@ -1,0 +1,14 @@
+# Personal data — keep off git (populated after running /setup)
+memory/*.md
+memory/archive/
+
+# Research outputs — personal, keep off git
+research/*
+!research/.gitkeep
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Logs
+*.log
